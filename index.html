@@ -84,7 +84,7 @@ body::before{content:'';position:fixed;inset:0;background-image:linear-gradient(
 .adm-role{font-family:'Share Tech Mono',monospace;font-size:8px;letter-spacing:2px;margin-top:2px;}
 .adm-contact{font-family:'Share Tech Mono',monospace;font-size:8px;color:rgba(0,245,255,0.3);margin-top:3px;}
 .adm-badge{font-family:'Share Tech Mono',monospace;font-size:7px;padding:3px 9px;border-radius:8px;flex-shrink:0;}
-.ft-item{display:flex;align-items:center;gap:12px;padding:12px 14px;background:rgba(7,20,40,0.75);border:1px solid rgba(0,245,255,0.08);border-radius:10px;margin-bottom:8px;transition:all 0.2s;text-decoration:none;}
+.ft-item{display:flex;align-items:center;gap:12px;padding:12px 14px;background:rgba(7,20,40,0.75);border:1px solid rgba(0,245,255,0.08);border-radius:10px;margin-bottom:8px;transition:all 0.2s;text-decoration:none;color:inherit;}
 .ft-item:hover{border-color:rgba(0,245,255,0.25);transform:translateX(3px);}
 .ft-ico{font-size:24px;flex-shrink:0;}
 .ft-info{flex:1;}
@@ -140,19 +140,13 @@ body::before{content:'';position:fixed;inset:0;background-image:linear-gradient(
 <body>
 <div class="particles" id="particles"></div>
 <div class="scanline"></div>
-
-<!-- TOP BAR -->
 <div class="topbar">
   <div class="tb-brand">NUSACYBERA</div>
-  <div class="tb-status">
-    <div class="tb-dot"></div>
-    <div class="tb-time" id="tbTime">--:--</div>
-  </div>
+  <div class="tb-status"><div class="tb-dot"></div><div class="tb-time" id="tbTime">--:--</div></div>
 </div>
 
-<!-- ══ HOME ══ -->
-<div class="page active" id="page-home">
-<div class="wrap">
+<!-- HOME -->
+<div class="page active" id="page-home"><div class="wrap">
   <div class="hero">
     <div class="hero-shield">
       <svg class="shield" viewBox="0 0 80 90" fill="none">
@@ -162,269 +156,158 @@ body::before{content:'';position:fixed;inset:0;background-image:linear-gradient(
       </svg>
     </div>
     <div class="hero-name">NUSACYBERA</div>
-    <div class="hero-tag">◈ KOMUNITAS DIGITAL INDONESIA ◈</div>
-    <div class="hero-motto">Santai • Seru • Anti Toxic 🔥</div>
+    <div class="hero-tag">&#9672; KOMUNITAS DIGITAL INDONESIA &#9672;</div>
+    <div class="hero-motto">Santai &#8226; Seru &#8226; Anti Toxic &#128293;</div>
     <div class="pills">
-      <div class="pill">⚖️ Integritas</div>
-      <div class="pill">🤝 Toleransi</div>
-      <div class="pill">💡 Inovasi</div>
-      <div class="pill">🔗 Kolaborasi</div>
-      <div class="pill">🛡️ Keamanan</div>
+      <div class="pill">&#9878;&#65039; Integritas</div>
+      <div class="pill">&#129309; Toleransi</div>
+      <div class="pill">&#128161; Inovasi</div>
+      <div class="pill">&#128279; Kolaborasi</div>
+      <div class="pill">&#128737;&#65039; Keamanan</div>
     </div>
-    <a class="btn-main" href="https://website-nc-delta.vercel.app/" target="_blank">🚀 GABUNG NUSACYBERA!</a>
+    <a class="btn-main" href="https://website-nc-delta.vercel.app/" target="_blank">&#128640; GABUNG NUSACYBERA!</a>
     <div style="font-family:'Share Tech Mono',monospace;font-size:8px;color:rgba(6,255,165,0.4);letter-spacing:3px;text-align:center;margin-bottom:16px;">TAP UNTUK JOIN WHATSAPP GROUP</div>
   </div>
-
   <div class="clock-wrap">
     <div>
-      <div class="cl-label">◈ JAM WIB SEKARANG</div>
+      <div class="cl-label">&#9672; JAM WIB SEKARANG</div>
       <div class="cl-time" id="clTime">--:--:--</div>
       <div class="cl-date" id="clDate">---</div>
     </div>
   </div>
-
   <div class="orn"><div class="orn-l"></div><div class="orn-d"></div><div class="orn-l"></div></div>
-  <div class="sec">◈ TENTANG NUSACYBERA ◈</div>
-
+  <div class="sec">&#9672; TENTANG NUSACYBERA &#9672;</div>
   <div class="card gc">
-    <p style="font-family:'Rajdhani',sans-serif;font-size:14px;color:#c8dff0;line-height:1.9;">NUSACYBERA adalah komunitas digital Indonesia yang berfokus pada kenyamanan member. Tempat ngobrol bebas, share proyek & mendapat apresiasi dari admin! 🙌<br/><br/>Meski berbasis WA — tapi di baliknya ada <strong style="color:var(--cyan)">sistem digital seperti app</strong> yang terus berkembang dari hari ke hari! 🚀</p>
+    <p style="font-family:'Rajdhani',sans-serif;font-size:14px;color:#c8dff0;line-height:1.9;">NUSACYBERA adalah komunitas digital Indonesia yang berfokus pada kenyamanan member. Tempat ngobrol bebas, share proyek &amp; mendapat apresiasi dari admin!<br/><br/>Meski berbasis WA &#8212; tapi di baliknya ada <strong style="color:var(--cyan)">sistem digital seperti app</strong> yang terus berkembang! &#128640;</p>
   </div>
-
   <div style="display:grid;grid-template-columns:1fr 1fr 1fr;gap:8px;margin-bottom:12px;">
-    <div style="background:rgba(7,20,40,0.8);border:1px solid rgba(0,245,255,0.1);border-radius:10px;padding:12px;text-align:center;position:relative;overflow:hidden;">
-      <div style="position:absolute;top:0;left:0;right:0;height:1px;background:linear-gradient(90deg,transparent,var(--cyan),transparent);"></div>
-      <div style="font-family:'Orbitron',monospace;font-size:22px;font-weight:900;color:var(--gold);">10</div>
-      <div style="font-family:'Share Tech Mono',monospace;font-size:7px;color:rgba(0,245,255,0.3);letter-spacing:2px;margin-top:3px;">MEMBER</div>
-    </div>
-    <div style="background:rgba(7,20,40,0.8);border:1px solid rgba(0,245,255,0.1);border-radius:10px;padding:12px;text-align:center;position:relative;overflow:hidden;">
-      <div style="position:absolute;top:0;left:0;right:0;height:1px;background:linear-gradient(90deg,transparent,var(--gold),transparent);"></div>
-      <div style="font-family:'Orbitron',monospace;font-size:22px;font-weight:900;color:var(--gold);">7+</div>
-      <div style="font-family:'Share Tech Mono',monospace;font-size:7px;color:rgba(0,245,255,0.3);letter-spacing:2px;margin-top:3px;">FITUR</div>
-    </div>
-    <div style="background:rgba(7,20,40,0.8);border:1px solid rgba(0,245,255,0.1);border-radius:10px;padding:12px;text-align:center;position:relative;overflow:hidden;">
-      <div style="position:absolute;top:0;left:0;right:0;height:1px;background:linear-gradient(90deg,transparent,var(--green),transparent);"></div>
-      <div style="font-family:'Orbitron',monospace;font-size:22px;font-weight:900;color:var(--green);">24/7</div>
-      <div style="font-family:'Share Tech Mono',monospace;font-size:7px;color:rgba(0,245,255,0.3);letter-spacing:2px;margin-top:3px;">AKTIF</div>
-    </div>
+    <div style="background:rgba(7,20,40,0.8);border:1px solid rgba(0,245,255,0.1);border-radius:10px;padding:12px;text-align:center;position:relative;overflow:hidden;"><div style="position:absolute;top:0;left:0;right:0;height:1px;background:linear-gradient(90deg,transparent,var(--cyan),transparent);"></div><div style="font-family:'Orbitron',monospace;font-size:22px;font-weight:900;color:var(--gold);">10</div><div style="font-family:'Share Tech Mono',monospace;font-size:7px;color:rgba(0,245,255,0.3);letter-spacing:2px;margin-top:3px;">MEMBER</div></div>
+    <div style="background:rgba(7,20,40,0.8);border:1px solid rgba(0,245,255,0.1);border-radius:10px;padding:12px;text-align:center;position:relative;overflow:hidden;"><div style="position:absolute;top:0;left:0;right:0;height:1px;background:linear-gradient(90deg,transparent,var(--gold),transparent);"></div><div style="font-family:'Orbitron',monospace;font-size:22px;font-weight:900;color:var(--gold);">7+</div><div style="font-family:'Share Tech Mono',monospace;font-size:7px;color:rgba(0,245,255,0.3);letter-spacing:2px;margin-top:3px;">FITUR</div></div>
+    <div style="background:rgba(7,20,40,0.8);border:1px solid rgba(0,245,255,0.1);border-radius:10px;padding:12px;text-align:center;position:relative;overflow:hidden;"><div style="position:absolute;top:0;left:0;right:0;height:1px;background:linear-gradient(90deg,transparent,var(--green),transparent);"></div><div style="font-family:'Orbitron',monospace;font-size:22px;font-weight:900;color:var(--green);">24/7</div><div style="font-family:'Share Tech Mono',monospace;font-size:7px;color:rgba(0,245,255,0.3);letter-spacing:2px;margin-top:3px;">AKTIF</div></div>
   </div>
+  <div class="foot"><div class="foot-b">NUSACYBERA</div><div class="foot-s">KOMUNITAS DIGITAL INDONESIA &#127470;&#127465;</div></div>
+</div></div>
 
-  <div class="foot"><div class="foot-b">NUSACYBERA</div><div class="foot-s">KOMUNITAS DIGITAL INDONESIA 🇮🇩</div></div>
-</div>
-</div>
-
-<!-- ══ INFO ══ -->
-<div class="page" id="page-info">
-<div class="wrap">
-  <div class="info-hero">
-    <div class="info-title">👥 INFO KOMUNITAS</div>
-    <div class="info-sub">◈ PROFIL RESMI NUSACYBERA ◈</div>
-  </div>
-
-  <div class="sec">◈ IDENTITAS KOMUNITAS ◈</div>
+<!-- INFO -->
+<div class="page" id="page-info"><div class="wrap">
+  <div class="info-hero"><div class="info-title">&#128101; INFO KOMUNITAS</div><div class="info-sub">&#9672; PROFIL RESMI NUSACYBERA &#9672;</div></div>
+  <div class="sec">&#9672; IDENTITAS KOMUNITAS &#9672;</div>
   <div class="card gc" style="margin-bottom:12px;">
     <div style="display:flex;flex-direction:column;gap:8px;">
-      <div style="display:flex;justify-content:space-between;align-items:center;padding:7px 0;border-bottom:1px solid rgba(0,245,255,0.06);">
-        <span style="font-family:'Share Tech Mono',monospace;font-size:8px;color:rgba(255,77,109,0.5);letter-spacing:2px;">NAMA</span>
-        <span style="font-family:'Orbitron',monospace;font-size:10px;color:#e8f4ff;font-weight:700;">NUSACYBERA</span>
-      </div>
-      <div style="display:flex;justify-content:space-between;align-items:center;padding:7px 0;border-bottom:1px solid rgba(0,245,255,0.06);">
-        <span style="font-family:'Share Tech Mono',monospace;font-size:8px;color:rgba(255,77,109,0.5);letter-spacing:2px;">STATUS</span>
-        <span style="font-family:'Share Tech Mono',monospace;font-size:9px;color:var(--green);">🔓 BUKA 24 JAM</span>
-      </div>
-      <div style="display:flex;justify-content:space-between;align-items:center;padding:7px 0;border-bottom:1px solid rgba(0,245,255,0.06);">
-        <span style="font-family:'Share Tech Mono',monospace;font-size:8px;color:rgba(255,77,109,0.5);letter-spacing:2px;">MEMBER</span>
-        <span style="font-family:'Orbitron',monospace;font-size:10px;color:var(--gold);font-weight:700;">10 ORANG</span>
-      </div>
-      <div style="display:flex;justify-content:space-between;align-items:center;padding:7px 0;">
-        <span style="font-family:'Share Tech Mono',monospace;font-size:8px;color:rgba(255,77,109,0.5);letter-spacing:2px;">PLATFORM</span>
-        <span style="font-family:'Share Tech Mono',monospace;font-size:9px;color:var(--cyan2);">WHATSAPP + WEB</span>
-      </div>
+      <div style="display:flex;justify-content:space-between;align-items:center;padding:7px 0;border-bottom:1px solid rgba(0,245,255,0.06);"><span style="font-family:'Share Tech Mono',monospace;font-size:8px;color:rgba(255,77,109,0.5);letter-spacing:2px;">NAMA</span><span style="font-family:'Orbitron',monospace;font-size:10px;color:#e8f4ff;font-weight:700;">NUSACYBERA</span></div>
+      <div style="display:flex;justify-content:space-between;align-items:center;padding:7px 0;border-bottom:1px solid rgba(0,245,255,0.06);"><span style="font-family:'Share Tech Mono',monospace;font-size:8px;color:rgba(255,77,109,0.5);letter-spacing:2px;">STATUS</span><span style="font-family:'Share Tech Mono',monospace;font-size:9px;color:var(--green);">&#128275; BUKA 24 JAM</span></div>
+      <div style="display:flex;justify-content:space-between;align-items:center;padding:7px 0;border-bottom:1px solid rgba(0,245,255,0.06);"><span style="font-family:'Share Tech Mono',monospace;font-size:8px;color:rgba(255,77,109,0.5);letter-spacing:2px;">MEMBER</span><span style="font-family:'Orbitron',monospace;font-size:10px;color:var(--gold);font-weight:700;">10 ORANG</span></div>
+      <div style="display:flex;justify-content:space-between;align-items:center;padding:7px 0;"><span style="font-family:'Share Tech Mono',monospace;font-size:8px;color:rgba(255,77,109,0.5);letter-spacing:2px;">PLATFORM</span><span style="font-family:'Share Tech Mono',monospace;font-size:9px;color:var(--cyan2);">WHATSAPP + WEB</span></div>
     </div>
   </div>
-
   <div class="orn"><div class="orn-l"></div><div class="orn-d"></div><div class="orn-l"></div></div>
-  <div class="sec">◈ TIM ADMIN ◈</div>
+  <div class="sec">&#9672; TIM ADMIN &#9672;</div>
   <div class="admin-grid">
-    <div class="admin-card ow">
-      <div class="adm-av av-ow">R</div>
-      <div class="adm-info">
-        <div class="adm-name">Risky</div>
-        <div class="adm-role" style="color:var(--gold);">👑 OWNER & PENDIRI</div>
-        <div class="adm-contact">+62 852-3693-6481</div>
-      </div>
-      <div class="adm-badge" style="background:rgba(255,209,102,0.1);color:var(--gold);border:1px solid rgba(255,209,102,0.25);">ALPHA</div>
-    </div>
-    <div class="admin-card md">
-      <div class="adm-av av-md">W</div>
-      <div class="adm-info">
-        <div class="adm-name">Wildan</div>
-        <div class="adm-role" style="color:var(--cyan);">🛡️ MODERATOR</div>
-        <div class="adm-contact">+62 878-4502-4546</div>
-      </div>
-      <div class="adm-badge" style="background:rgba(0,245,255,0.08);color:var(--cyan);border:1px solid rgba(0,245,255,0.2);">BETA</div>
-    </div>
-    <div class="admin-card ad">
-      <div class="adm-av av-ad">L</div>
-      <div class="adm-info">
-        <div class="adm-name">Louis</div>
-        <div class="adm-role" style="color:var(--cyan2);">🛡️ ADMIN</div>
-        <div class="adm-contact">+62 838-5768-4032</div>
-      </div>
-      <div class="adm-badge" style="background:rgba(0,180,216,0.08);color:var(--cyan2);border:1px solid rgba(0,180,216,0.2);">GAMMA</div>
-    </div>
-    <div class="admin-card ad">
-      <div class="adm-av av-ad">K</div>
-      <div class="adm-info">
-        <div class="adm-name">King</div>
-        <div class="adm-role" style="color:var(--cyan2);">🛡️ ADMIN</div>
-        <div class="adm-contact">+62 895-3322-40998</div>
-      </div>
-      <div class="adm-badge" style="background:rgba(0,180,216,0.08);color:var(--cyan2);border:1px solid rgba(0,180,216,0.2);">GAMMA</div>
-    </div>
+    <div class="admin-card ow"><div class="adm-av av-ow">R</div><div class="adm-info"><div class="adm-name">Risky</div><div class="adm-role" style="color:var(--gold);">&#128081; OWNER &amp; PENDIRI</div><div class="adm-contact">+62 852-3693-6481</div></div><div class="adm-badge" style="background:rgba(255,209,102,0.1);color:var(--gold);border:1px solid rgba(255,209,102,0.25);">ALPHA</div></div>
+    <div class="admin-card md"><div class="adm-av av-md">W</div><div class="adm-info"><div class="adm-name">Wildan</div><div class="adm-role" style="color:var(--cyan);">&#128737;&#65039; MODERATOR</div><div class="adm-contact">+62 878-4502-4546</div></div><div class="adm-badge" style="background:rgba(0,245,255,0.08);color:var(--cyan);border:1px solid rgba(0,245,255,0.2);">BETA</div></div>
+    <div class="admin-card ad"><div class="adm-av av-ad">L</div><div class="adm-info"><div class="adm-name">Louis</div><div class="adm-role" style="color:var(--cyan2);">&#128737;&#65039; ADMIN</div><div class="adm-contact">+62 838-5768-4032</div></div><div class="adm-badge" style="background:rgba(0,180,216,0.08);color:var(--cyan2);border:1px solid rgba(0,180,216,0.2);">GAMMA</div></div>
+    <div class="admin-card ad"><div class="adm-av av-ad">K</div><div class="adm-info"><div class="adm-name">King</div><div class="adm-role" style="color:var(--cyan2);">&#128737;&#65039; ADMIN</div><div class="adm-contact">+62 895-3322-40998</div></div><div class="adm-badge" style="background:rgba(0,180,216,0.08);color:var(--cyan2);border:1px solid rgba(0,180,216,0.2);">GAMMA</div></div>
   </div>
-
   <div class="orn"><div class="orn-l"></div><div class="orn-d"></div><div class="orn-l"></div></div>
-  <div class="sec">◈ MEDIA SOSIAL ◈</div>
+  <div class="sec">&#9672; MEDIA SOSIAL &#9672;</div>
   <div class="card" style="padding:12px;">
     <div style="display:flex;flex-direction:column;gap:7px;">
-      <a href="https://www.instagram.com/nusa_cybera?igsh=bXZmeGRnNjJ4bnJ5" target="_blank" style="display:flex;align-items:center;gap:9px;text-decoration:none;padding:7px 0;border-bottom:1px solid rgba(0,245,255,0.05);"><span style="font-size:16px;">📸</span><span style="font-family:'Share Tech Mono',monospace;font-size:9px;color:#ff6eb4;">@nusa_cybera</span><span style="margin-left:auto;font-family:'Share Tech Mono',monospace;font-size:7px;color:rgba(255,110,180,0.4);">INSTAGRAM →</span></a>
-      <a href="https://tiktok.com/@nusacybera.official5" target="_blank" style="display:flex;align-items:center;gap:9px;text-decoration:none;padding:7px 0;border-bottom:1px solid rgba(0,245,255,0.05);"><span style="font-size:16px;">🎵</span><span style="font-family:'Share Tech Mono',monospace;font-size:9px;color:#69C9D0;">@nusacybera.official5</span><span style="margin-left:auto;font-family:'Share Tech Mono',monospace;font-size:7px;color:rgba(105,201,208,0.4);">TIKTOK →</span></a>
-      <a href="https://share.upscrolled.com/en/user/625ba34f-6754-4a1e-b7c1-3c9c7731b9e1/" target="_blank" style="display:flex;align-items:center;gap:9px;text-decoration:none;padding:7px 0;"><span style="font-size:16px;">📱</span><span style="font-family:'Share Tech Mono',monospace;font-size:9px;color:var(--cyan);">@NusaCybera</span><span style="margin-left:auto;font-family:'Share Tech Mono',monospace;font-size:7px;color:rgba(0,245,255,0.4);">UPSCROLLED →</span></a>
+      <a href="https://www.instagram.com/nusa_cybera?igsh=bXZmeGRnNjJ4bnJ5" target="_blank" style="display:flex;align-items:center;gap:9px;text-decoration:none;padding:7px 0;border-bottom:1px solid rgba(0,245,255,0.05);"><span style="font-size:16px;">&#128247;</span><span style="font-family:'Share Tech Mono',monospace;font-size:9px;color:#ff6eb4;">@nusa_cybera</span><span style="margin-left:auto;font-family:'Share Tech Mono',monospace;font-size:7px;color:rgba(255,110,180,0.4);">INSTAGRAM &#8594;</span></a>
+      <a href="https://tiktok.com/@nusacybera.official5" target="_blank" style="display:flex;align-items:center;gap:9px;text-decoration:none;padding:7px 0;border-bottom:1px solid rgba(0,245,255,0.05);"><span style="font-size:16px;">&#127925;</span><span style="font-family:'Share Tech Mono',monospace;font-size:9px;color:#69C9D0;">@nusacybera.official5</span><span style="margin-left:auto;font-family:'Share Tech Mono',monospace;font-size:7px;color:rgba(105,201,208,0.4);">TIKTOK &#8594;</span></a>
+      <a href="https://share.upscrolled.com/en/user/625ba34f-6754-4a1e-b7c1-3c9c7731b9e1/" target="_blank" style="display:flex;align-items:center;gap:9px;text-decoration:none;padding:7px 0;"><span style="font-size:16px;">&#128241;</span><span style="font-family:'Share Tech Mono',monospace;font-size:9px;color:var(--cyan);">@NusaCybera</span><span style="margin-left:auto;font-family:'Share Tech Mono',monospace;font-size:7px;color:rgba(0,245,255,0.4);">UPSCROLLED &#8594;</span></a>
     </div>
   </div>
-
-  <div class="foot"><div class="foot-b">NUSACYBERA</div><div class="foot-s">INFO KOMUNITAS RESMI 👥</div></div>
-</div>
- <!-- ══ FITUR ══ -->
-<div class="page" id="page-fitur">
-<div class="wrap">
-  <div style="text-align:center;margin-bottom:16px;">
-    <div style="font-family:'Orbitron',monospace;font-size:18px;font-weight:900;color:var(--cyan);letter-spacing:3px;margin-bottom:4px;">⚡ FITUR</div>
-    <div style="font-family:'Share Tech Mono',monospace;font-size:9px;color:var(--gold);letter-spacing:3px;">GRUPNYA WA — SISTEMNYA KAYAK APP 😎</div>
-  </div>
-
-  <div class="sec">◈ SUDAH LIVE ◈</div>
-  <a class="ft-item" href="https://nc-web-olive.vercel.app/" target="_blank"><div class="ft-ico">🌐</div><div class="ft-info"><div class="ft-name">WEBSITE RESMI</div><div class="ft-desc">Website resmi dengan navigasi lengkap</div></div><div class="ft-bdg live">✅ LIVE</div></a>
-  <a class="ft-item" href="https://forum-nusa-cybera.vercel.app/" target="_blank"><div class="ft-ico">💬</div><div class="ft-info"><div class="ft-name">FORUM KOMUNITAS</div><div class="ft-desc">Diskusi & ngobrol 24 jam bebas</div></div><div class="ft-bdg live">✅ LIVE</div></a>
-  <a class="ft-item" href="https://laporan-keluar-nuscybera.vercel.app/" target="_blank"><div class="ft-ico">🚪</div><div class="ft-info"><div class="ft-name">LAPORAN + KELUAR</div><div class="ft-desc">Lapor member & keluar sopan</div></div><div class="ft-bdg live">✅ LIVE</div></a>
-  <a class="ft-item" href="https://sosial-media-smoky.vercel.app/" target="_blank"><div class="ft-ico">📱</div><div class="ft-info"><div class="ft-name">SOCIAL MEDIA HUB</div><div class="ft-desc">Semua sosmed NC dalam 1 link</div></div><div class="ft-bdg live">✅ LIVE</div></a>
-  <a class="ft-item" href="https://spesial-sigma.vercel.app/" target="_blank"><div class="ft-ico">🌙</div><div class="ft-info"><div class="ft-name">FITUR SPESIAL LEBARAN</div><div class="ft-desc">Ucapan Idul Fitri 1446H resmi</div></div><div class="ft-bdg live">✅ LIVE</div></a>
-  <a class="ft-item" href="https://trading-forex-gamma.vercel.app/" target="_blank"><div class="ft-ico">📈</div><div class="ft-info"><div class="ft-name">TRADING FOREX</div><div class="ft-desc">Simulasi trading edukasi gratis</div></div><div class="ft-bdg live">✅ LIVE</div></a>
-
-  <div class="orn"><div class="orn-l"></div><div class="orn-d"></div><div class="orn-l"></div></div>
-  <div class="sec">◈ SEGERA HADIR ◈</div>
-  <div class="ft-item" style="opacity:0.6;"><div class="ft-ico">📚</div><div class="ft-info"><div class="ft-name">PELATIHAN TRADING</div><div class="ft-desc">Edukasi forex gratis — setelah lebaran!</div></div><div class="ft-bdg soon">🔜 SOON</div></div>
-  <div class="ft-item" style="opacity:0.6;"><div class="ft-ico">🔮</div><div class="ft-info"><div class="ft-name">??? COMING SOON</div><div class="ft-desc">Fitur misterius yang masih dirahasiakan!</div></div><div class="ft-bdg soon">🔜 SOON</div></div>
-
-  <div class="foot"><div class="foot-b">NUSACYBERA</div><div class="foot-s">TERUS BERKEMBANG SETIAP HARI 🔥</div></div>
-</div>
-</div>
-
-<!-- ══ ATURAN ══ -->
-<div class="page" id="page-aturan">
-<div class="wrap">
-  <div style="text-align:center;margin-bottom:16px;">
-    <div style="font-family:'Orbitron',monospace;font-size:18px;font-weight:900;color:var(--gold);letter-spacing:3px;margin-bottom:4px;">📜 KONSTITUSI</div>
-    <div style="font-family:'Share Tech Mono',monospace;font-size:9px;color:var(--cyan2);letter-spacing:3px;">RESMI DIKELUARKAN NUSACYBERA</div>
-  </div>
-
-  <div class="card gc" style="text-align:center;margin-bottom:12px;">
-    <div style="font-family:'Share Tech Mono',monospace;font-size:8px;color:var(--gold);letter-spacing:3px;margin-bottom:8px;">◈ PEMBUKAAN ◈</div>
-    <p style="font-family:'Rajdhani',sans-serif;font-size:14px;color:#c8dff0;line-height:1.8;">Dengan semangat kami hadirkan komunitas ini, dan kami juga akan menindaklanjuti member yang tidak toleransi. 🛡️</p>
-  </div>
-
-  <div class="bab"><div class="bab-hd"><div class="bab-n">BAB I</div><div class="bab-t">IDENTITAS</div></div><div class="bab-txt"><div class="psl">PASAL 1</div>Nama organisasi ini adalah <strong style="color:var(--gold)">NUSACYBERA</strong>.<br/><br/><div class="psl">PASAL 2</div>Komunitas yang berfokus pada kenyamanan para member. Punya proyek? Boleh di-share! 🙌<br/><br/><div class="psl">PASAL 3</div>NUSACYBERA bersifat <strong style="color:var(--gold)">terbuka</strong>. Ngobrol santai dan tidak Toxic.</div></div>
-
-  <div class="bab"><div class="bab-hd"><div class="bab-n">BAB II</div><div class="bab-t">VISI & MISI</div></div><div class="bab-txt"><div class="psl">PASAL 4 — VISI</div>🎯 Membuat komunitas ini ramai di kalangan pemuda Indonesia.<br/><br/><div class="psl">PASAL 5 — MISI</div>1. Mengembangkan rasa syukur yang tinggi<br/>2. Menciptakan tempat yang nyaman<br/>3. Menjaga keamanan bersama<br/>4. Membangun toleransi antar agama<br/>5. Mengedukasi satu sama lain</div></div>
-
-  <div class="bab"><div class="bab-hd"><div class="bab-n">BAB V</div><div class="bab-t">HAK & ATURAN</div></div><div class="bab-txt">✅ Ngobrol santai & bercanda bebas 😄<br/>✅ Grup buka <strong style="color:var(--green)">24 JAM penuh</strong> 🔓<br/>❌ Dilarang kirim stiker 🔞<br/>❌ Dilarang rasisme<br/>❌ Dilarang paksa pindah agama<br/><br/><div style="background:rgba(255,77,109,0.07);border:1px solid rgba(255,77,109,0.2);border-radius:8px;padding:8px 12px;margin-top:8px;"><strong style="color:var(--red);">⚠️ Konsekuensi:</strong><br/>🔔 Pelanggaran I — Peringatan!<br/>🚫 Pelanggaran II — <strong style="color:var(--red);">Langsung Kick!</strong></div></div></div>
-
-  <div class="card rd">
-    <div style="font-family:'Orbitron',monospace;font-size:9px;color:var(--red);letter-spacing:3px;text-align:center;margin-bottom:10px;">⚠️ PERINGATAN RESMI ⚠️</div>
-    <div style="font-family:'Rajdhani',sans-serif;font-size:13px;color:#ffcdd2;line-height:1.8;">📢 Pengumuman resmi hanya dari <strong>Risky, Wildan, Louis & King</strong><br/>💻 Fitur resmi hanya dari <strong>Risky</strong><br/>❌ Di luar itu — <strong style="color:var(--red);">PALSU!</strong><br/><br/>📞 Kontak:<br/>👑 Risky: +62 852-3693-6481<br/>🛡️ Wildan: +62 878-4502-4546</div>
-  </div>
-
-  <div class="foot"><div class="foot-b">NUSACYBERA</div><div class="foot-s">RESMI DIKELUARKAN ADMIN TEAM 🇮🇩</div></div>
-</div>
-</div>
-
-<!-- ══ PORTAL ══ -->
-<div class="page" id="page-portal">
-<div class="wrap">
-  <div style="text-align:center;margin-bottom:16px;">
-    <div style="font-family:'Orbitron',monospace;font-size:18px;font-weight:900;color:var(--cyan);letter-spacing:3px;margin-bottom:4px;">🔗 PORTAL</div>
-    <div style="font-family:'Share Tech Mono',monospace;font-size:9px;color:var(--gold);letter-spacing:3px;">◈ SEMUA LINK RESMI DALAM 1 HALAMAN ◈</div>
-  </div>
-
-  <div class="sec">◈ FITUR & WEBSITE ◈</div>
-  <a class="portal-link" href="https://nc-web-olive.vercel.app/" target="_blank" style="border-color:rgba(0,245,255,0.2);color:var(--cyan);"><div class="pl-ico">🌐</div><div class="pl-info"><div class="pl-name">WEBSITE RESMI</div><div class="pl-url">nc-web-olive.vercel.app</div></div><div class="pl-arr">→</div></a>
-  <a class="portal-link" href="https://forum-nusa-cybera.vercel.app/" target="_blank" style="border-color:rgba(255,209,102,0.2);color:var(--gold);"><div class="pl-ico">💬</div><div class="pl-info"><div class="pl-name">FORUM KOMUNITAS</div><div class="pl-url">forum-nusa-cybera.vercel.app</div></div><div class="pl-arr">→</div></a>
-  <a class="portal-link" href="https://laporan-keluar-nuscybera.vercel.app/" target="_blank" style="border-color:rgba(255,77,109,0.2);color:var(--red);"><div class="pl-ico">🚪</div><div class="pl-info"><div class="pl-name">LAPORAN + KELUAR GRUP</div><div class="pl-url">laporan-keluar-nuscybera.vercel.app</div></div><div class="pl-arr">→</div></a>
-  <a class="portal-link" href="https://sosial-media-smoky.vercel.app/" target="_blank" style="border-color:rgba(6,255,165,0.2);color:var(--green);"><div class="pl-ico">📱</div><div class="pl-info"><div class="pl-name">SOCIAL MEDIA HUB</div><div class="pl-url">sosial-media-smoky.vercel.app</div></div><div class="pl-arr">→</div></a>
-  <a class="portal-link" href="https://spesial-sigma.vercel.app/" target="_blank" style="border-color:rgba(255,209,102,0.25);color:var(--gold2);"><div class="pl-ico">🌙</div><div class="pl-info"><div class="pl-name">FITUR SPESIAL LEBARAN</div><div class="pl-url">spesial-sigma.vercel.app</div></div><div class="pl-arr">→</div></a>
-  <a class="portal-link" href="https://trading-forex-gamma.vercel.app/" target="_blank" style="border-color:rgba(176,106,255,0.2);color:var(--purple);"><div class="pl-ico">📈</div><div class="pl-info"><div class="pl-name">TRADING FOREX</div><div class="pl-url">trading-forex-gamma.vercel.app</div></div><div class="pl-arr">→</div></a>
-
-  <div class="orn"><div class="orn-l"></div><div class="orn-d"></div><div class="orn-l"></div></div>
-  <div class="sec">◈ SOSIAL MEDIA ◈</div>
-  <a class="portal-link" href="https://www.instagram.com/nusa_cybera?igsh=bXZmeGRnNjJ4bnJ5" target="_blank" style="border-color:rgba(255,110,180,0.2);color:#ff6eb4;"><div class="pl-ico">📸</div><div class="pl-info"><div class="pl-name">INSTAGRAM</div><div class="pl-url">@nusa_cybera</div></div><div class="pl-arr">→</div></a>
-  <a class="portal-link" href="https://tiktok.com/@nusacybera.official5" target="_blank" style="border-color:rgba(105,201,208,0.2);color:#69C9D0;"><div class="pl-ico">🎵</div><div class="pl-info"><div class="pl-name">TIKTOK</div><div class="pl-url">@nusacybera.official5</div></div><div class="pl-arr">→</div></a>
-  <a class="portal-link" href="https://share.upscrolled.com/en/user/625ba34f-6754-4a1e-b7c1-3c9c7731b9e1/" target="_blank" style="border-color:rgba(0,245,255,0.2);color:var(--cyan);"><div class="pl-ico">📱</div><div class="pl-info"><div class="pl-name">UPSCROLLED</div><div class="pl-url">@NusaCybera</div></div><div class="pl-arr">→</div></a>
-  <a class="portal-link" href="https://website-nc-delta.vercel.app/" target="_blank" style="border-color:rgba(6,255,165,0.2);color:var(--green);"><div class="pl-ico">💬</div><div class="pl-info"><div class="pl-name">JOIN WHATSAPP GROUP</div><div class="pl-url">website-nc-delta.vercel.app</div></div><div class="pl-arr">→</div></a>
-
-  <div class="foot"><div class="foot-b">NUSACYBERA</div><div class="foot-s">SEMUA LINK RESMI NUSACYBERA 🔗</div></div>
-</div>
+  <div class="foot"><div class="foot-b">NUSACYBERA</div><div class="foot-s">INFO KOMUNITAS RESMI &#128101;</div></div>
 </div></div>
-<!-- ══ AI GUIDE ══ -->
-<div class="page" id="page-ai">
-<div class="wrap">
+
+<!-- FITUR -->
+<div class="page" id="page-fitur"><div class="wrap">
+  <div style="text-align:center;margin-bottom:16px;"><div style="font-family:'Orbitron',monospace;font-size:18px;font-weight:900;color:var(--cyan);letter-spacing:3px;margin-bottom:4px;">&#9889; FITUR</div><div style="font-family:'Share Tech Mono',monospace;font-size:9px;color:var(--gold);letter-spacing:3px;">GRUPNYA WA &#8212; SISTEMNYA KAYAK APP &#128526;</div></div>
+  <div class="sec">&#9672; SUDAH LIVE &#9672;</div>
+  <a class="ft-item" href="https://nc-web-olive.vercel.app/" target="_blank"><div class="ft-ico">&#127760;</div><div class="ft-info"><div class="ft-name">WEBSITE RESMI</div><div class="ft-desc">Website resmi dengan navigasi lengkap</div></div><div class="ft-bdg live">&#10003; LIVE</div></a>
+  <a class="ft-item" href="https://forum-nusa-cybera.vercel.app/" target="_blank"><div class="ft-ico">&#128172;</div><div class="ft-info"><div class="ft-name">FORUM KOMUNITAS</div><div class="ft-desc">Diskusi &amp; ngobrol 24 jam bebas</div></div><div class="ft-bdg live">&#10003; LIVE</div></a>
+  <a class="ft-item" href="https://laporan-keluar-nuscybera.vercel.app/" target="_blank"><div class="ft-ico">&#128682;</div><div class="ft-info"><div class="ft-name">LAPORAN + KELUAR</div><div class="ft-desc">Lapor member &amp; keluar sopan</div></div><div class="ft-bdg live">&#10003; LIVE</div></a>
+  <a class="ft-item" href="https://sosial-media-smoky.vercel.app/" target="_blank"><div class="ft-ico">&#128241;</div><div class="ft-info"><div class="ft-name">SOCIAL MEDIA HUB</div><div class="ft-desc">Semua sosmed NC dalam 1 link</div></div><div class="ft-bdg live">&#10003; LIVE</div></a>
+  <a class="ft-item" href="https://spesial-sigma.vercel.app/" target="_blank"><div class="ft-ico">&#127769;</div><div class="ft-info"><div class="ft-name">FITUR SPESIAL LEBARAN</div><div class="ft-desc">Ucapan Idul Fitri 1446H resmi</div></div><div class="ft-bdg live">&#10003; LIVE</div></a>
+  <a class="ft-item" href="https://trading-forex-gamma.vercel.app/" target="_blank"><div class="ft-ico">&#128200;</div><div class="ft-info"><div class="ft-name">TRADING FOREX</div><div class="ft-desc">Simulasi trading edukasi gratis</div></div><div class="ft-bdg live">&#10003; LIVE</div></a>
+  <div class="orn"><div class="orn-l"></div><div class="orn-d"></div><div class="orn-l"></div></div>
+  <div class="sec">&#9672; SEGERA HADIR &#9672;</div>
+  <div class="ft-item" style="opacity:0.6;"><div class="ft-ico">&#128218;</div><div class="ft-info"><div class="ft-name">PELATIHAN TRADING</div><div class="ft-desc">Edukasi forex gratis &#8212; setelah lebaran!</div></div><div class="ft-bdg soon">&#128252; SOON</div></div>
+  <div class="ft-item" style="opacity:0.6;"><div class="ft-ico">&#128302;</div><div class="ft-info"><div class="ft-name">??? COMING SOON</div><div class="ft-desc">Fitur misterius yang masih dirahasiakan!</div></div><div class="ft-bdg soon">&#128252; SOON</div></div>
+  <div class="foot"><div class="foot-b">NUSACYBERA</div><div class="foot-s">TERUS BERKEMBANG SETIAP HARI &#128293;</div></div>
+</div></div>
+
+<!-- ATURAN -->
+<div class="page" id="page-aturan"><div class="wrap">
+  <div style="text-align:center;margin-bottom:16px;"><div style="font-family:'Orbitron',monospace;font-size:18px;font-weight:900;color:var(--gold);letter-spacing:3px;margin-bottom:4px;">&#128220; KONSTITUSI</div><div style="font-family:'Share Tech Mono',monospace;font-size:9px;color:var(--cyan2);letter-spacing:3px;">RESMI DIKELUARKAN NUSACYBERA</div></div>
+  <div class="card gc" style="text-align:center;margin-bottom:12px;"><div style="font-family:'Share Tech Mono',monospace;font-size:8px;color:var(--gold);letter-spacing:3px;margin-bottom:8px;">&#9672; PEMBUKAAN &#9672;</div><p style="font-family:'Rajdhani',sans-serif;font-size:14px;color:#c8dff0;line-height:1.8;">Dengan semangat kami hadirkan komunitas ini, dan kami juga akan menindaklanjuti member yang tidak toleransi.</p></div>
+  <div class="bab"><div class="bab-hd"><div class="bab-n">BAB I</div><div class="bab-t">IDENTITAS</div></div><div class="bab-txt"><div class="psl">PASAL 1</div>Nama organisasi ini adalah <strong style="color:var(--gold)">NUSACYBERA</strong>.<br/><br/><div class="psl">PASAL 2</div>Komunitas yang berfokus pada kenyamanan para member. Punya proyek? Boleh di-share!<br/><br/><div class="psl">PASAL 3</div>NUSACYBERA bersifat <strong style="color:var(--gold)">terbuka</strong>. Ngobrol santai dan tidak Toxic.</div></div>
+  <div class="bab"><div class="bab-hd"><div class="bab-n">BAB II</div><div class="bab-t">VISI &amp; MISI</div></div><div class="bab-txt"><div class="psl">PASAL 4 &#8212; VISI</div>Membuat komunitas ini ramai di kalangan pemuda Indonesia.<br/><br/><div class="psl">PASAL 5 &#8212; MISI</div>1. Mengembangkan rasa syukur yang tinggi<br/>2. Menciptakan tempat yang nyaman<br/>3. Menjaga keamanan bersama<br/>4. Membangun toleransi antar agama<br/>5. Mengedukasi satu sama lain</div></div>
+  <div class="bab"><div class="bab-hd"><div class="bab-n">BAB V</div><div class="bab-t">HAK &amp; ATURAN</div></div><div class="bab-txt">&#10003; Ngobrol santai &amp; bercanda bebas<br/>&#10003; Grup buka <strong style="color:var(--green)">24 JAM penuh</strong><br/>&#10007; Dilarang kirim stiker tidak pantas<br/>&#10007; Dilarang rasisme<br/>&#10007; Dilarang paksa pindah agama<br/><br/><div style="background:rgba(255,77,109,0.07);border:1px solid rgba(255,77,109,0.2);border-radius:8px;padding:8px 12px;margin-top:8px;"><strong style="color:var(--red);">Konsekuensi:</strong><br/>Pelanggaran I &#8212; Peringatan!<br/>Pelanggaran II &#8212; <strong style="color:var(--red);">Langsung Kick!</strong></div></div></div>
+  <div class="card rd"><div style="font-family:'Orbitron',monospace;font-size:9px;color:var(--red);letter-spacing:3px;text-align:center;margin-bottom:10px;">PERINGATAN RESMI</div><div style="font-family:'Rajdhani',sans-serif;font-size:13px;color:#ffcdd2;line-height:1.8;">Pengumuman resmi hanya dari <strong>Risky, Wildan, Louis &amp; King</strong><br/>Fitur resmi hanya dari <strong>Risky</strong><br/>Di luar itu &#8212; <strong style="color:var(--red);">PALSU!</strong><br/><br/>Kontak:<br/>Risky: +62 852-3693-6481<br/>Wildan: +62 878-4502-4546</div></div>
+  <div class="foot"><div class="foot-b">NUSACYBERA</div><div class="foot-s">RESMI DIKELUARKAN ADMIN TEAM &#127470;&#127465;</div></div>
+</div></div>
+
+<!-- PORTAL -->
+<div class="page" id="page-portal"><div class="wrap">
+  <div style="text-align:center;margin-bottom:16px;"><div style="font-family:'Orbitron',monospace;font-size:18px;font-weight:900;color:var(--cyan);letter-spacing:3px;margin-bottom:4px;">&#128279; PORTAL</div><div style="font-family:'Share Tech Mono',monospace;font-size:9px;color:var(--gold);letter-spacing:3px;">&#9672; SEMUA LINK RESMI DALAM 1 HALAMAN &#9672;</div></div>
+  <div class="sec">&#9672; FITUR &amp; WEBSITE &#9672;</div>
+  <a class="portal-link" href="https://nc-web-olive.vercel.app/" target="_blank" style="border-color:rgba(0,245,255,0.2);color:var(--cyan);"><div class="pl-ico">&#127760;</div><div class="pl-info"><div class="pl-name">WEBSITE RESMI</div><div class="pl-url">nc-web-olive.vercel.app</div></div><div class="pl-arr">&#8594;</div></a>
+  <a class="portal-link" href="https://forum-nusa-cybera.vercel.app/" target="_blank" style="border-color:rgba(255,209,102,0.2);color:var(--gold);"><div class="pl-ico">&#128172;</div><div class="pl-info"><div class="pl-name">FORUM KOMUNITAS</div><div class="pl-url">forum-nusa-cybera.vercel.app</div></div><div class="pl-arr">&#8594;</div></a>
+  <a class="portal-link" href="https://laporan-keluar-nuscybera.vercel.app/" target="_blank" style="border-color:rgba(255,77,109,0.2);color:var(--red);"><div class="pl-ico">&#128682;</div><div class="pl-info"><div class="pl-name">LAPORAN + KELUAR GRUP</div><div class="pl-url">laporan-keluar-nuscybera.vercel.app</div></div><div class="pl-arr">&#8594;</div></a>
+  <a class="portal-link" href="https://sosial-media-smoky.vercel.app/" target="_blank" style="border-color:rgba(6,255,165,0.2);color:var(--green);"><div class="pl-ico">&#128241;</div><div class="pl-info"><div class="pl-name">SOCIAL MEDIA HUB</div><div class="pl-url">sosial-media-smoky.vercel.app</div></div><div class="pl-arr">&#8594;</div></a>
+  <a class="portal-link" href="https://spesial-sigma.vercel.app/" target="_blank" style="border-color:rgba(255,209,102,0.25);color:var(--gold2);"><div class="pl-ico">&#127769;</div><div class="pl-info"><div class="pl-name">FITUR SPESIAL LEBARAN</div><div class="pl-url">spesial-sigma.vercel.app</div></div><div class="pl-arr">&#8594;</div></a>
+  <a class="portal-link" href="https://trading-forex-gamma.vercel.app/" target="_blank" style="border-color:rgba(176,106,255,0.2);color:var(--purple);"><div class="pl-ico">&#128200;</div><div class="pl-info"><div class="pl-name">TRADING FOREX</div><div class="pl-url">trading-forex-gamma.vercel.app</div></div><div class="pl-arr">&#8594;</div></a>
+  <div class="orn"><div class="orn-l"></div><div class="orn-d"></div><div class="orn-l"></div></div>
+  <div class="sec">&#9672; SOSIAL MEDIA &#9672;</div>
+  <a class="portal-link" href="https://www.instagram.com/nusa_cybera?igsh=bXZmeGRnNjJ4bnJ5" target="_blank" style="border-color:rgba(255,110,180,0.2);color:#ff6eb4;"><div class="pl-ico">&#128247;</div><div class="pl-info"><div class="pl-name">INSTAGRAM</div><div class="pl-url">@nusa_cybera</div></div><div class="pl-arr">&#8594;</div></a>
+  <a class="portal-link" href="https://tiktok.com/@nusacybera.official5" target="_blank" style="border-color:rgba(105,201,208,0.2);color:#69C9D0;"><div class="pl-ico">&#127925;</div><div class="pl-info"><div class="pl-name">TIKTOK</div><div class="pl-url">@nusacybera.official5</div></div><div class="pl-arr">&#8594;</div></a>
+  <a class="portal-link" href="https://share.upscrolled.com/en/user/625ba34f-6754-4a1e-b7c1-3c9c7731b9e1/" target="_blank" style="border-color:rgba(0,245,255,0.2);color:var(--cyan);"><div class="pl-ico">&#128241;</div><div class="pl-info"><div class="pl-name">UPSCROLLED</div><div class="pl-url">@NusaCybera</div></div><div class="pl-arr">&#8594;</div></a>
+  <a class="portal-link" href="https://website-nc-delta.vercel.app/" target="_blank" style="border-color:rgba(6,255,165,0.2);color:var(--green);"><div class="pl-ico">&#128172;</div><div class="pl-info"><div class="pl-name">JOIN WHATSAPP GROUP</div><div class="pl-url">website-nc-delta.vercel.app</div></div><div class="pl-arr">&#8594;</div></a>
+  <div class="foot"><div class="foot-b">NUSACYBERA</div><div class="foot-s">SEMUA LINK RESMI NUSACYBERA &#128279;</div></div>
+</div></div>
+<!-- NC-AI -->
+<div class="page" id="page-ai"><div class="wrap">
   <div class="ai-header">
-    <div class="ai-avatar">🤖</div>
+    <div class="ai-avatar">&#129302;</div>
     <div class="ai-name">NC-AI GUIDE</div>
-    <div class="ai-sub">◈ ASISTEN VIRTUAL NUSACYBERA ◈</div>
+    <div class="ai-sub">&#9672; ASISTEN VIRTUAL NUSACYBERA &#9672;</div>
   </div>
-
-  <div class="card pp" style="text-align:center;margin-bottom:12px;">
-    <p style="font-family:'Rajdhani',sans-serif;font-size:13px;color:#e8d8ff;line-height:1.7;">Halo fam! Aku <strong style="color:var(--purple);">NC-AI</strong> — asisten virtual NUSACYBERA! 😄<br/>Tanya apapun tentang komunitas ini — aku siap bantu! 🚀</p>
-  </div>
-
+  <div class="card pp" style="text-align:center;margin-bottom:12px;"><p style="font-family:'Rajdhani',sans-serif;font-size:13px;color:#e8d8ff;line-height:1.7;">Halo fam! Aku <strong style="color:var(--purple);">NC-AI</strong> &#8212; asisten virtual NUSACYBERA! Tanya apapun tentang komunitas ini &#8212; aku siap bantu!</p></div>
   <div class="ai-chat" id="aiChat">
     <div class="msg">
-      <div class="msg-av av-ai">🤖</div>
-      <div class="msg-bubble bubble-ai">Halo fam! Selamat datang di NUSACYBERA! 👋<br/><br/>Aku NC-AI, asisten virtual komunitas ini. Ada yang mau kamu tanyakan? Aku bisa bantu info tentang fitur, aturan, cara join, atau apa saja tentang NUSACYBERA! 😄🔥</div>
+      <div class="msg-av av-ai">&#129302;</div>
+      <div class="msg-bubble bubble-ai">Halo fam! Selamat datang di NUSACYBERA!<br/><br/>Aku NC-AI, asisten virtual komunitas ini. Tanya apa saja tentang NUSACYBERA &#8212; aku siap bantu! Coba tap pertanyaan di bawah atau ketik sendiri!</div>
     </div>
   </div>
-
-  <div class="sec" style="margin-bottom:8px;">◈ PERTANYAAN CEPAT ◈</div>
+  <div class="sec" style="margin-bottom:8px;">&#9672; PERTANYAAN CEPAT &#9672;</div>
   <div class="ai-quick">
-    <div class="aq-btn" onclick="quickAsk('Cara join NUSACYBERA?')">🚀 Cara join?</div>
-    <div class="aq-btn" onclick="quickAsk('Apa aturan NUSACYBERA?')">📜 Aturan?</div>
-    <div class="aq-btn" onclick="quickAsk('Tentang Owner Risky')">👑 Owner?</div>
-    <div class="aq-btn" onclick="quickAsk('Tentang Moderator Wildan')">🛡️ Moderator?</div>
-    <div class="aq-btn" onclick="quickAsk('Tentang Admin Louis')">🛡️ Louis?</div>
-    <div class="aq-btn" onclick="quickAsk('Tentang Admin King')">🛡️ King?</div>
-    <div class="aq-btn" onclick="quickAsk('Fitur apa saja yang ada?')">⚡ Fitur?</div>
-    <div class="aq-btn" onclick="quickAsk('Sosial media NUSACYBERA?')">📱 Sosmed?</div>
-    <div class="aq-btn" onclick="quickAsk('Apa itu NUSACYBERA?')">❓ Tentang NC?</div>
-    <div class="aq-btn" onclick="quickAsk('Kontak admin NUSACYBERA?')">📞 Kontak?</div>
+    <div class="aq-btn" onclick="quickAsk('Cara join NUSACYBERA?')">&#128640; Cara join?</div>
+    <div class="aq-btn" onclick="quickAsk('Apa aturan NUSACYBERA?')">&#128220; Aturan?</div>
+    <div class="aq-btn" onclick="quickAsk('Tentang Owner Risky')">&#128081; Owner?</div>
+    <div class="aq-btn" onclick="quickAsk('Tentang Moderator Wildan')">&#128737; Moderator?</div>
+    <div class="aq-btn" onclick="quickAsk('Tentang Admin Louis')">&#128737; Louis?</div>
+    <div class="aq-btn" onclick="quickAsk('Tentang Admin King')">&#128737; King?</div>
+    <div class="aq-btn" onclick="quickAsk('Fitur apa saja yang ada?')">&#9889; Fitur?</div>
+    <div class="aq-btn" onclick="quickAsk('Sosial media NUSACYBERA?')">&#128241; Sosmed?</div>
+    <div class="aq-btn" onclick="quickAsk('Apa itu NUSACYBERA?')">&#10067; Tentang NC?</div>
+    <div class="aq-btn" onclick="quickAsk('Kontak admin NUSACYBERA?')">&#128222; Kontak?</div>
   </div>
-
   <div class="ai-input-wrap">
     <input class="ai-input" id="aiInput" type="text" placeholder="Tanya sesuatu tentang NUSACYBERA..." onkeydown="if(event.key==='Enter')sendMsg()"/>
-    <button class="ai-send" onclick="sendMsg()">KIRIM ✈️</button>
+    <button class="ai-send" onclick="sendMsg()">KIRIM</button>
   </div>
-
-  <div class="foot"><div class="foot-b">NC-AI GUIDE</div><div class="foot-s">ASISTEN VIRTUAL NUSACYBERA 🤖</div></div>
-</div>
-</div>
+  <div class="foot"><div class="foot-b">NC-AI GUIDE</div><div class="foot-s">ASISTEN VIRTUAL NUSACYBERA &#129302;</div></div>
+</div></div>
 
 <!-- BOTTOM NAV -->
 <div class="bottom-nav">
-  <div class="bn-item active" onclick="showPage('home')"><div class="bn-icon">🏠</div><div class="bn-label">HOME</div></div>
-  <div class="bn-item" onclick="showPage('info')"><div class="bn-icon">👥</div><div class="bn-label">INFO</div></div>
-  <div class="bn-item" onclick="showPage('fitur')"><div class="bn-icon">⚡</div><div class="bn-label">FITUR</div></div>
-  <div class="bn-item" onclick="showPage('aturan')"><div class="bn-icon">📜</div><div class="bn-label">ATURAN</div></div>
-  <div class="bn-item" onclick="showPage('portal')"><div class="bn-icon">🔗</div><div class="bn-label">PORTAL</div></div>
-  <div class="bn-item" onclick="showPage('ai')"><div class="bn-icon">🤖</div><div class="bn-label">NC-AI</div></div>
+  <div class="bn-item active" onclick="showPage('home')"><div class="bn-icon">&#127968;</div><div class="bn-label">HOME</div></div>
+  <div class="bn-item" onclick="showPage('info')"><div class="bn-icon">&#128101;</div><div class="bn-label">INFO</div></div>
+  <div class="bn-item" onclick="showPage('fitur')"><div class="bn-icon">&#9889;</div><div class="bn-label">FITUR</div></div>
+  <div class="bn-item" onclick="showPage('aturan')"><div class="bn-icon">&#128220;</div><div class="bn-label">ATURAN</div></div>
+  <div class="bn-item" onclick="showPage('portal')"><div class="bn-icon">&#128279;</div><div class="bn-label">PORTAL</div></div>
+  <div class="bn-item" onclick="showPage('ai')"><div class="bn-icon">&#129302;</div><div class="bn-label">NC-AI</div></div>
 </div>
 
 <script>
@@ -465,20 +348,20 @@ const KB={
   fitur:['fitur','feature','link','website','forum','trading','laporan','lebaran'],
   sosmed:['sosial media','sosmed','instagram','tiktok','upscrolled','ig','tt'],
   about:['apa itu','tentang nusacybera','komunitas','nc itu'],
-  kontak:['kontak','contact','nomor','hubungi','wa admin','telpon'],
+  kontak:['kontak','contact','nomor','hubungi','wa admin','telpon']
 };
 const ANS={
-  join:`Cara join NUSACYBERA sangat mudah fam! 😄\n\n1️⃣ Tap tombol 🚀 GABUNG di halaman Home\n2️⃣ Atau buka: website-nc-delta.vercel.app\n3️⃣ Isi form & langsung masuk grup WA!\n\nGratis & santai! 🔥`,
-  aturan:`Aturan utama NUSACYBERA:\n\n✅ Ngobrol santai & bercanda bebas\n✅ Grup buka 24 JAM penuh\n❌ Dilarang kirim stiker 🔞\n❌ Dilarang rasisme\n❌ Dilarang paksa pindah agama\n\n⚠️ Pelanggaran I = Peringatan\n🚫 Pelanggaran II = Langsung Kick!\n\nLengkapnya di tab 📜 Aturan ya fam!`,
-  allAdmin:`Tim Admin NUSACYBERA:\n\n👑 Risky — Owner & Pendiri\n🛡️ Wildan — Moderator\n🛡️ Louis — Admin\n🛡️ King — Admin\n\nMau tau lebih detail salah satu? Tanya aja! 😄`,
-  owner:`👑 RISKY — OWNER & PENDIRI\n\nRisky adalah pendiri sekaligus owner NUSACYBERA! 🔥\n\n💡 Fakta keren:\n• Semua fitur dibuat pakai HP — tanpa laptop!\n• Coding sambil sekolah\n• Benerin error berkali-kali tapi tidak menyerah! 💪\n• Mentor trading forex\n\n📞 Kontak: +62 852-3693-6481\n🔐 Clearance: ALPHA`,
-  moderator:`🛡️ WILDAN — MODERATOR\n\nWildan adalah moderator & tangan kanan Owner!\n\n💡 Peran:\n• Mendampingi Owner Risky\n• Menggantikan Owner saat berhalangan\n• Menjaga ketertiban komunitas\n• Menyetujui keputusan penting\n\n📞 Kontak: +62 878-4502-4546\n🔐 Clearance: BETA`,
-  adminLouis:`🛡️ LOUIS — ADMIN\n\nLouis adalah Admin NUSACYBERA!\n\n💡 Peran:\n• Menjaga ketertiban komunitas\n• Menyambut member baru\n• Operasional harian grup\n• Upload fitur atas izin Owner\n\n📞 Kontak: +62 838-5768-4032\n🔐 Clearance: GAMMA`,
-  adminKing:`🛡️ KING — ADMIN\n\nKing adalah Admin NUSACYBERA!\n\n💡 Peran:\n• Menjaga ketertiban komunitas\n• Menyambut member baru\n• Operasional harian grup\n• Upload fitur atas izin Owner\n\n📞 Kontak: +62 895-3322-40998\n🔐 Clearance: GAMMA`,
-  fitur:`Fitur NUSACYBERA yang sudah live:\n\n🌐 Website Resmi\n💬 Forum Komunitas\n🚪 Laporan + Keluar Grup\n📱 Social Media Hub\n🌙 Fitur Spesial Lebaran\n📈 Trading Forex (Simulasi)\n\nSemuanya BERBASIS LINK! 🔥\n\nCek semua di tab ⚡ Fitur!`,
-  sosmed:`Sosial Media NUSACYBERA:\n\n📸 Instagram: @nusa_cybera\n🎵 TikTok: @nusacybera.official5\n📱 UpScrolled: @NusaCybera (27 followers)\n💬 WhatsApp Group: buka 24 jam\n\nFollow semua ya fam! 😄`,
-  about:`NUSACYBERA adalah komunitas digital Indonesia! 🇮🇩\n\nGrupnya WA — tapi sistemnya kayak app! 😎\n\n👥 10 member aktif\n🔥 7+ fitur live\n⏰ Buka 24/7\n\nSantai • Seru • Anti Toxic 💪\n\nDibuat dari nol pakai HP oleh Risky!`,
-  kontak:`Kontak resmi admin NUSACYBERA:\n\n👑 Risky (Owner)\n+62 852-3693-6481\n\n🛡️ Wildan (Moderator)\n+62 878-4502-4546\n\n🛡️ Louis (Admin)\n+62 838-5768-4032\n\n🛡️ King (Admin)\n+62 895-3322-40998\n\n⚠️ Hati-hati penipuan!`,
+  join:'Cara join NUSACYBERA sangat mudah fam!\n\n1. Tap tombol GABUNG di halaman Home\n2. Atau buka: website-nc-delta.vercel.app\n3. Isi form & langsung masuk grup WA!\n\nGratis & santai!',
+  aturan:'Aturan utama NUSACYBERA:\n\nTidak diperbolehkan:\n- Kirim stiker tidak pantas\n- Rasisme\n- Paksa pindah agama\n\nDisilakan:\n- Ngobrol santai & bercanda bebas\n- Grup buka 24 JAM penuh\n\nPelanggaran I = Peringatan\nPelanggaran II = Langsung Kick!\n\nLengkapnya di tab Aturan ya fam!',
+  allAdmin:'Tim Admin NUSACYBERA:\n\nRisky - Owner & Pendiri\nWildan - Moderator\nLouis - Admin\nKing - Admin\n\nMau tau lebih detail? Tanya aja!',
+  owner:'RISKY - OWNER & PENDIRI\n\nRisky adalah pendiri sekaligus owner NUSACYBERA!\n\nFakta keren:\n- Semua fitur dibuat pakai HP tanpa laptop!\n- Coding sambil sekolah\n- Tidak menyerah meski error berkali-kali!\n- Mentor trading forex\n\nKontak: +62 852-3693-6481',
+  moderator:'WILDAN - MODERATOR\n\nWildan adalah moderator & tangan kanan Owner!\n\nPeran:\n- Mendampingi Owner Risky\n- Menggantikan Owner saat berhalangan\n- Menjaga ketertiban komunitas\n\nKontak: +62 878-4502-4546',
+  adminLouis:'LOUIS - ADMIN\n\nLouis adalah Admin NUSACYBERA!\n\nPeran:\n- Menjaga ketertiban komunitas\n- Menyambut member baru\n- Operasional harian grup\n\nKontak: +62 838-5768-4032',
+  adminKing:'KING - ADMIN\n\nKing adalah Admin NUSACYBERA!\n\nPeran:\n- Menjaga ketertiban komunitas\n- Menyambut member baru\n- Operasional harian grup\n\nKontak: +62 895-3322-40998',
+  fitur:'Fitur NUSACYBERA yang sudah live:\n\n- Website Resmi\n- Forum Komunitas\n- Laporan + Keluar Grup\n- Social Media Hub\n- Fitur Spesial Lebaran\n- Trading Forex (Simulasi)\n\nSemuanya BERBASIS LINK!\n\nCek semua di tab Fitur!',
+  sosmed:'Sosial Media NUSACYBERA:\n\nInstagram: @nusa_cybera\nTikTok: @nusacybera.official5\nUpScrolled: @NusaCybera (27 followers)\nWhatsApp Group: buka 24 jam\n\nFollow semua ya fam!',
+  about:'NUSACYBERA adalah komunitas digital Indonesia!\n\nGrupnya WA tapi sistemnya kayak app!\n\n- 10 member aktif\n- 7+ fitur live\n- Buka 24/7\n\nSantai, Seru & Anti Toxic!\n\nDibuat dari nol pakai HP oleh Risky!',
+  kontak:'Kontak resmi admin NUSACYBERA:\n\nRisky (Owner): +62 852-3693-6481\nWildan (Moderator): +62 878-4502-4546\nLouis (Admin): +62 838-5768-4032\nKing (Admin): +62 895-3322-40998\n\nHati-hati penipuan!'
 };
 
 function getAIReply(msg){
@@ -489,8 +372,8 @@ function getAIReply(msg){
   if(KB.adminKing.some(k=>low.includes(k)))return ANS.adminKing;
   if(KB.allAdmin.some(k=>low.includes(k)))return ANS.allAdmin;
   if(low.includes('admin'))return ANS.allAdmin;
-  for(const [k,kws] of Object.entries(KB)){if(kws.some(kw=>low.includes(kw)))return ANS[k];}
-  return `Hmm aku belum tau tentang itu fam! 😅\n\nCoba tanya:\n• Tentang Owner Risky\n• Tentang Moderator Wildan\n• Tentang Admin Louis / King\n• Cara join?\n• Aturan NUSACYBERA?\n• Fitur apa saja?\n\nCek tab yang tersedia ya fam! 😄🔥`;
+  for(const[k,kws]of Object.entries(KB)){if(kws.some(kw=>low.includes(kw)))return ANS[k];}
+  return 'Hmm aku belum tau tentang itu fam!\n\nCoba tanya:\n- Tentang Owner Risky\n- Tentang Moderator Wildan\n- Tentang Admin Louis / King\n- Cara join?\n- Aturan NUSACYBERA?\n- Fitur apa saja?';
 }
 
 function clearChat(){
@@ -502,7 +385,7 @@ function addMsg(text,isUser){
   const chat=document.getElementById('aiChat');
   const div=document.createElement('div');
   div.className='msg'+(isUser?' user':'');
-  div.innerHTML=`<div class="msg-av ${isUser?'av-usr':'av-ai'}">${isUser?'😄':'🤖'}</div><div class="msg-bubble ${isUser?'bubble-usr':'bubble-ai'}">${text.replace(/\n/g,'<br/>')}</div>`;
+  div.innerHTML='<div class="msg-av '+(isUser?'av-usr':'av-ai')+'">'+(isUser?'&#128516;':'&#129302;')+'</div><div class="msg-bubble '+(isUser?'bubble-usr':'bubble-ai')+'">'+text.replace(/\n/g,'<br/>')+'</div>';
   chat.appendChild(div);
   chat.scrollTop=chat.scrollHeight;
 }
@@ -511,7 +394,7 @@ function showTyping(){
   const chat=document.getElementById('aiChat');
   const div=document.createElement('div');
   div.className='msg';div.id='typingIndicator';
-  div.innerHTML=`<div class="msg-av av-ai">🤖</div><div class="msg-bubble bubble-ai"><div class="typing"><div class="typing-dot"></div><div class="typing-dot"></div><div class="typing-dot"></div></div></div>`;
+  div.innerHTML='<div class="msg-av av-ai">&#129302;</div><div class="msg-bubble bubble-ai"><div class="typing"><div class="typing-dot"></div><div class="typing-dot"></div><div class="typing-dot"></div></div></div>';
   chat.appendChild(div);chat.scrollTop=chat.scrollHeight;
 }
 
